@@ -66,6 +66,10 @@ public class StudentUtilityApp {
         System.out.println("\n--- Print Numbers from 1 to N ---");
         System.out.print("Enter a number N: ");
         int n = scanner.nextInt();
+        if (n < 1) {
+            System.out.println("Please enter a positive number greater than 0.");
+            return;
+        }
         System.out.print("Numbers: ");
         for (int i = 1; i <= n; i++) {
             System.out.print(i);
