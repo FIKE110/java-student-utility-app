@@ -64,10 +64,49 @@ public class StudentUtilityApp {
     
     private static void printNumbersToN() {
         System.out.println("\n--- Print Numbers from 1 to N ---");
+        System.out.print("Enter a number N: ");
+        int n = scanner.nextInt();
+        System.out.print("Numbers: ");
+        for (int i = 1; i <= n; i++) {
+            System.out.print(i);
+            if (i < n) {
+                System.out.print(" ");
+            }
+        }
+        System.out.println();
     }
     
     private static void displayDayOfWeek() {
         System.out.println("\n--- Display Day of the Week ---");
+        System.out.print("Enter a number (1-7): ");
+        int day = scanner.nextInt();
+        String dayName;
+        switch (day) {
+            case 1:
+                dayName = "Monday";
+                break;
+            case 2:
+                dayName = "Tuesday";
+                break;
+            case 3:
+                dayName = "Wednesday";
+                break;
+            case 4:
+                dayName = "Thursday";
+                break;
+            case 5:
+                dayName = "Friday";
+                break;
+            case 6:
+                dayName = "Saturday";
+                break;
+            case 7:
+                dayName = "Sunday";
+                break;
+            default:
+                dayName = "Invalid day";
+        }
+        System.out.println(day + " -> " + dayName);
     }
     
     private static void exitProgram() {
