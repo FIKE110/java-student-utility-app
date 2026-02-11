@@ -46,10 +46,20 @@ public class StudentUtilityApp {
     
     private static void addTwoNumbers() {
         System.out.println("\n--- Add Two Numbers ---");
+        System.out.print("Enter first number: ");
+        int num1 = scanner.nextInt();
+        System.out.print("Enter second number: ");
+        int num2 = scanner.nextInt();
+        int sum = num1 + num2;
+        System.out.println("Result: " + num1 + " + " + num2 + " = " + sum);
     }
     
     private static void checkEvenOrOdd() {
         System.out.println("\n--- Check EVEN or ODD ---");
+        System.out.print("Enter a number: ");
+        int number = scanner.nextInt();
+        String result = (number % 2 == 0) ? "EVEN" : "ODD";
+        System.out.println(number + " is " + result);
     }
     
     private static void printNumbersToN() {
