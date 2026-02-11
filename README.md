@@ -104,4 +104,4 @@ Thank you for using the app
 
 ## Author
 
-CHIHURUM IKECHUKWU Fortune
+CHIHURUM IKECHUKWU FORTUNE
